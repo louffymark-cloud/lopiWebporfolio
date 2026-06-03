@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+.container-main {
+display: flex;
+}
+
+.container-nav {
+display: flex;
+flex-direction: column;
+margin: 20px;
+width: 100vw;
+gap: 10px;
+}
+
+.content {
+background-color: aqua;
+height: 100vh;
+width: 100vw;
+}
+
+#sidebar {
+display: flex;
+align-items: center;
+width: 200px;
+height: 100vh;
+background-color: rgb(56, 56, 56);
+}
+
+#first-row {
+display: flex;
+justify-content: center;
+gap: 30px;
+padding-top: 30px;
+width: 100%;
+height: 50vh;
+background-color: rgb(148, 148, 148);
+}
+
+#second-row {
+display: flex;
+justify-content: center;
+}
+
+#box1, #box2 {
+flex-direction: column;
+}
+
+#box1 {
+background-color: rgb(226, 142, 142);
+width: 150px;
+height: 150px;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+
+#box2 {
+display: flex;
+justify-content: center;
+align-items: center;
+background-color: rgb(39, 197, 110);
+width: 150px;
+height: 150px;
+}
+
+#box3 {
+display: flex;
+justify-content: center;
+align-items: center;
+background-repeat: no-repeat;
+width: 100vw;
+height: 100vh;
+}
+
+#box1 #img, #box2 #img {
+margin-top: 20px;
+width: 100px;
+height: 100px;
+background-image: url("https://share.google/pJF3FZEHIxseX0Usy");
+}
+</style>
+</head>
+<body>
+<div class="container-main">
+<div id="sidebar">
+<div class="container-nav">
+<button>Home</button>
+<button>Profile</button>
+<button>Projects</button>
+<button>Contact Us</button>
+</div>
+</div>
+
+<div id="content">
+<div id="first-row">
+<div id="box1">
+<div id="img"></div>
+<span>Some text here</span>
+</div>
+
+<div id="box2"> 
+<img src="https://static.wikia.nocookie.net/onepiece/images/d/d8/Monkey_D._Luffy_Manga_Post_Timeskip_Infobox.png/revision/latest?cb=20141011154302" id="box2" /
+<span></span>
+</div>
+</div>
+
+<div id="second-row">
+<img src="https://media.thepopverse.com/media/luffy-gear-5-eyes-and-smiling-g3aldq0s12hfhnfhqgldqcg4py.jpg" id="box3" />
+</div>
+</div>
+</div>
+</body>
+</html>
